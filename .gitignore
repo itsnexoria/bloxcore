@@ -40,3 +40,8 @@ Thumbs.db
 coverage/
 *.tmp
 *.temp
+
+# Local secrets and runtime files
+.dev.vars.*
+# Dependencies and generated output
+# Editor and operating system files
